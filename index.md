@@ -9,9 +9,9 @@ series: "Österliche Freudenzeit 2023"
 summary: "Die Welt braucht Brücken, nicht Gräben und Zäune. Das heißt, die Welt braucht Brückenbauer. Wie schön, wenn unsere Konfis so verbindend leben. Am besten können das nämlich die, zu denen Gott schon seine Brücke gebaut hat."
 source: pfarrplaner
 source_id: "374@www.pfarrplaner.de"
-cover: cover.
+cover: brueckenbau-gmbh.jpg
 cover_alt: "Titelbild zur Predigt \"Brückenbau GmbH\"."
-audio: audio.mp3
+audio: brueckenbau-gmbh.mp3
 audio_duration: "10:05"
 legacy_id: 374
 events:
